@@ -1,5 +1,5 @@
-## Hummus 
+# Hummus 
 
-#Ingredients
-#Servings
-#Instructions
+## Ingredients
+## Servings
+## Instructions
